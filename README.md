@@ -50,4 +50,4 @@ The dataset is not included in this repository.
 
 ## References
 
-The implementation draws on the MSM, MSMP and MSMP+ product duplicate detection literature. The similarity implementation is MSM-inspired rather than an exact reproduction of the published algorithms.
+The implementation draws on the MSM, MSMP and MSMP+ product duplicate detection literature. The similarity implementation is not an exact reproduction of the published algorithms but it was based on / inspired by MSM.
