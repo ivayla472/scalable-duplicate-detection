@@ -1,5 +1,3 @@
-# scalable-duplicate-detection
-Scalable product duplicate detection using MinHash, LSH and MSM-inspired similarity.
 # Scalable Product Duplicate Detection
 
 This repository contains the Python implementation for the Data Mining assignment on scalable product duplicate detection.
@@ -36,6 +34,19 @@ The notebook also reports pair completeness (PC), pair quality (PQ), F1*, precis
 3. Make the dataset available at the path specified in the notebook.
 4. Install the required Python packages if necessary.
 5. Run the cells sequentially.
+
+### Dataset setup
+
+The notebook uses the `TVs-all-merged.zip` dataset provided for the assignment.
+
+To run the notebook in Google Colab:
+
+1. Download the dataset from the course materials.
+2. Upload `TVs-all-merged.zip` to the Colab session using the Files panel.
+3. Confirm that the file is located at `/content/TVs-all-merged.zip`.
+4. Run the notebook from top to bottom.
+
+The dataset is not included in this repository.
 
 ## References
 
