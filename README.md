@@ -27,26 +27,32 @@ The notebook also reports pair completeness (PC), pair quality (PQ), F1*, precis
 
 - `DataMining_Deduplication_assignment.ipynb` — implementation, experiments, evaluation and figures.
 
+## Structure of the notebook
+
+`DataMiningASS_v4.ipynb` runs in this order:
+
+1. Data loading and checks (duplicates, shops, leakage checks)
+2. Title normalization and character n-grams
+3. MinHash and LSH banding (own implementation)
+4. LSH configurations evaluated with bootstraps
+5. Jaccard and logistic regression classifiers (all-pairs benchmarks)
+6. Candidate-only scalable pipeline and timing
+7. MSMP and MSMP+ baseline representations (own reconstructions)
+8. MSM-inspired similarity and constrained single-linkage clustering
+9. Document-frequency pruned n-grams
+10. Full-pipeline comparison, tables, figures and significance tests
+
 ## Running the notebook
 
-1. Download the notebook.
-2. Open it in Jupyter Notebook or Google Colab.
-3. Make the dataset available at the path specified in the notebook.
-4. Install the required Python packages if necessary.
-5. Run the cells sequentially.
+Google Colab is recommended, because two cells that save figures and tables use `google.colab`. However, Jupyter Notebook is also possible.
 
-### Dataset setup
+1. Download the dataset from https://personal.eur.nl/frasincar/datasets/TVs-allmerged.zip (not included in this repository).
+2. Make sure the file is named `TVs-all-merged.zip` and upload it to Colab at `/content/TVs-all-merged.zip`.
+3. Run all cells from top to bottom. Do not skip the early cells: later cells reuse their variables, and one of them checks that the MinHash prime from the LSH cell is unchanged.
 
-The notebook uses the `TVs-all-merged.zip` dataset provided for the assignment.
+The full run takes roughly half an hour.
 
-To run the notebook in Google Colab:
-
-1. Download the dataset from the course materials.
-2. Upload `TVs-all-merged.zip` to the Colab session using the Files panel.
-3. Confirm that the file is located at `/content/TVs-all-merged.zip`.
-4. Run the notebook from top to bottom.
-
-The dataset is not included in this repository.
+Required packages: numpy, pandas, scipy, scikit-learn and matplotlib.
 
 ## References
 
